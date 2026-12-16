@@ -1,0 +1,21 @@
+Thu Nov 19 12:20:44 2026
+COPYRIGHT (C) B&R Industrial Automation GmbH
+
+Thu Nov 19 12:20:44 2026
+No ARsim registration found!
+
+Thu Nov 19 12:20:44 2026
+InstanceName: 01dd780741206850
+
+Thu Nov 19 12:20:44 2026
+WorkingDirectory: C:\Users\admin\Documents\duriki\lox\LrBr2\Temp\Simulation\SampleText\4PP065_0571_P74\
+
+Thu Nov 19 12:20:44 2026
+COMMAND_COLDSTART
+
+Thu Nov 19 12:20:46 2026
+Version: D4.52
+
+Thu Nov 19 12:20:49 2026
+COMMAND_TERMINATE
+

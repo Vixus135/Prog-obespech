@@ -1,0 +1,264 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RuleSetOptions>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\acp10map.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\sampletext\4pp065_0571_p74\motion\acp10map.ncm" LastWriteTime="2026-10-22 11:51:10" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\SampleText\4PP065_0571_P74\Motion\Acp10map.ncm&quot; -v V1.00.0 -a &quot;$(AS_PROJECT_PATH)\Physical\SampleText\Hardware.hw&quot; -L &quot;Acp10_MC: V5.11.1, Acp10man: V5.11.1, Acp10par: V5.11.1, NcGlobal: V5.11.1&quot; -P &quot;$(AS_PROJECT_PATH)&quot; -Z &quot;Acp10Arnc0: 5.11.1, mappView: 5.2.3, mappMotion: 5.2.1, mappCockpit: 5.2.1, mapp: 5.2.1, mappControl: 5.2.0, UnitSystem: n.d, TextSystem: n.d, ProgrammingSystem: n.d, Connectivity: n.d, AAS: n.d&quot; -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Acp10map.br&quot; -T SG4 -s &quot;SampleText.4PP065_0571_P74.Motion&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\acp10cfg.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\sampletext\4pp065_0571_p74\motion\acp10cfg.ncc" LastWriteTime="2026-10-22 11:51:10" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\SampleText\4PP065_0571_P74\Motion\Acp10cfg.ncc&quot; -a &quot;$(AS_PROJECT_PATH)\Physical\SampleText\Hardware.hw&quot; -m &quot;$(AS_PROJECT_PATH)\Physical\SampleText\4PP065_0571_P74\Motion\Acp10map.ncm&quot; -L &quot;Acp10_MC: V5.11.1, Acp10man: V5.11.1, Acp10par: V5.11.1, NcGlobal: V5.11.1&quot; -P &quot;$(AS_PROJECT_PATH)&quot; -Z &quot;Acp10Arnc0: 5.11.1, mappView: 5.2.3, mappMotion: 5.2.1, mappCockpit: 5.2.1, mapp: 5.2.1, mappControl: 5.2.0, UnitSystem: n.d, TextSystem: n.d, ProgrammingSystem: n.d, Connectivity: n.d, AAS: n.d&quot; -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\acp10cfg.br&quot; -T SG4 -s &quot;SampleText.4PP065_0571_P74.Motion&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\iomap.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\sampletext\4pp065_0571_p74\iomap.iom" LastWriteTime="2026-11-19 13:04:52" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\sampletext\4pp065_0571_p74\pvmap.vvm" LastWriteTime="2026-10-13 13:19:56" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\channelconfiguration.xml" LastWriteTime="2026-11-19 14:08:16" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\sampletext\hardware.hw" LastWriteTime="2026-11-19 12:29:40" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\sampletext\4pp065_0571_p74\cpu.sw" LastWriteTime="2026-11-10 16:10:56" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\SampleText\4PP065_0571_P74\IoMap.iom&quot; &quot;$(AS_PROJECT_PATH)\Physical\SampleText\4PP065_0571_P74\PvMap.vvm&quot; -m &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\ConfigInfo.cfi&quot; -g &quot;$(AS_PROJECT_PATH)\Temp\Objects\Declarations.lst&quot; -x &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\ChannelConfiguration.xml&quot; -v V1.00.0 -f &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74&quot; -iomap -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\iomap.br&quot; -T SG4 -B D4.52 -P &quot;$(AS_PROJECT_PATH)&quot; -s &quot;SampleText.4PP065_0571_P74&quot;" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ashwac.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\sampletext\hardware.hw" LastWriteTime="2026-11-19 12:29:40" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\SampleText\Hardware.hw&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\ashwac.br&quot; -L &quot;Acp10_MC: V5.11.1, Acp10man: V5.11.1, Acp10par: V5.11.1, Acp10sdc: V5.11.1, AsBrStr: V*, AsIecCon: V*, asstring: V*, astime: V*, brsystem: V*, DriveLib: V*, NcGlobal: V5.11.1, Operator: V*, Runtime: V*, sys_lib: V*&quot; -c &quot;SampleText&quot; -Z &quot;Acp10Arnc0: 5.11.1, UnitSystem: n.d, TextSystem: n.d, ProgrammingSystem: n.d, Connectivity: n.d, AAS: n.d&quot; -M IA32 -B D4.52 -P &quot;$(AS_PROJECT_PATH)&quot; -s &quot;SampleText&quot; -T SG4 " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\sysconf.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\sampletext\hardware.hw" LastWriteTime="2026-11-19 12:29:40" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\SampleText\Hardware.hw&quot;  -c &quot;SampleText&quot; -sysconf -S &quot;4PP065_0571_P74&quot; -F 1.6 -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\sysconf.br&quot; -T SG4 -B D4.52 -P &quot;$(AS_PROJECT_PATH)&quot; -s &quot;SampleText&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\asfw.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\sampletext\hardware.hw" LastWriteTime="2026-11-19 12:29:40" />
+    <Prerequisite ID="c:\brautomation\as45\upgrades\modified.txt" LastWriteTime="2021-04-13 18:34:06" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\SampleText\Hardware.hw&quot;  -v V1.00.0 -S &quot;4PP065_0571_P74&quot; -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\asfw.br&quot; -T SG4 -B D4.52 -P &quot;$(AS_PROJECT_PATH)&quot; -c &quot;SampleText&quot; -zip -s &quot;SampleText&quot; -firmware -F 1.6 " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ashwd.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\sampletext\hardware.hw" LastWriteTime="2026-11-19 12:29:40" />
+    <Prerequisite ID="c:\brautomation\as45\upgrades\modified.txt" LastWriteTime="2021-04-13 18:34:06" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\SampleText\Hardware.hw&quot;  -v V1.00.0 -S &quot;4PP065_0571_P74&quot; -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\ashwd.br&quot; -T SG4 -B D4.52 -P &quot;$(AS_PROJECT_PATH)&quot; -c &quot;SampleText&quot; -zip -s &quot;SampleText&quot; -hwd -F 1.6 " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\arconfig.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\sampletext\4pp065_0571_p74\iomap.iom" LastWriteTime="2026-11-19 13:04:52" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\sampletext\hardware.hw" LastWriteTime="2026-11-19 12:29:40" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\SampleText\4PP065_0571_P74\IoMap.iom&quot; &quot;$(AS_PROJECT_PATH)\Physical\SampleText\Hardware.hw&quot;  -arconfig -L &quot;Acp10_MC: V5.11.1, Acp10man: V5.11.1, Acp10par: V5.11.1, NcGlobal: V5.11.1&quot; -C &quot;/RT=1000 /AM=* /SDT=5 /DAIP=10.0.1.10 /REPO=11159 /ANSL=1 /PT=11169&quot; -D &quot;/IF=tcpip /LOPO=11159 /SA=1&quot; -c &quot;SampleText&quot; -v V1.00.0 -S &quot;4PP065_0571_P74&quot; -F 1.6 -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\arconfig.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\ChannelConfiguration.xml&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\HardwareConfiguration.xml&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\ReActionTechnologyConfiguration.xml&quot; -T SG4 -B D4.52 -P &quot;$(AS_PROJECT_PATH)&quot; -s &quot;SampleText&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\acp10sys.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\sampletext\4pp065_0571_p74\motion\acp10sys.br" LastWriteTime="2026-10-22 11:51:00" />
+    <CommandLine Parameter="/c copy /B /Y &quot;$(AS_PROJECT_PATH)\Physical\SampleText\4PP065_0571_P74\Motion\Acp10sys.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Acp10sys.br&quot; &gt; nul" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\udbdef.br">
+    <Prerequisite ID="c:\brautomation\as45\as\technologypackages\unitsystem\n.d\transfer\modules\sg4\udbdef.br" LastWriteTime="2018-11-12 17:25:24" />
+    <CommandLine Parameter="/c copy /B /Y &quot;C:\BrAutomation\AS45\AS\TechnologyPackages\UnitSystem\n.d\Transfer\Modules\SG4\udbdef.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\udbdef.br&quot; &gt; nul" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\tcdata\tcdata.imx">
+    <Prerequisite ID="c:\brautomation\as45\as\technologypackages\textsystem\n.d\objectcatalog\elements\textconfig\template\tc.textconfig" LastWriteTime="2018-11-12 17:25:24" />
+    <CommandLine Parameter=" -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\TCData\TCData.imx&quot; -c &quot;C:\BrAutomation\AS45\AS\TechnologyPackages\TextSystem\n.d\ObjectCatalog\Elements\TextConfig\Template\TC.textconfig&quot; -I &quot;C:\BrAutomation\AS\System\D0452&quot; &quot;C:\BrAutomation\AS45\AS\TechnologyPackages\Acp10Arnc0\5.11.1&quot; &quot;C:\BrAutomation\AS45\AS\TechnologyPackages\UnitSystem\n.d&quot; -P &quot;$(AS_PROJECT_PATH)&quot;" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\tcdata\tcdata.s18d">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\tcdata\tcdata.imx" LastWriteTime="2026-11-19 14:08:16" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\TCData\TCData.imx&quot; -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\TCData\TCData.s18d&quot;" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\tcdata.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\tcdata\tcdata.s18d" LastWriteTime="2026-11-19 14:08:18" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\TCData\TCData.s18d&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\TCData.br&quot; -t TextModule" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\role.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\sampletext\4pp065_0571_p74\accessandsecurity\userrolesystem\role.role" LastWriteTime="2026-10-13 13:19:56" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\SampleText\4PP065_0571_P74\AccessAndSecurity\UserRoleSystem\Role.role&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Role.br&quot; -zip -B D4.52 -F 1.6 -z n.d -P &quot;$(AS_PROJECT_PATH)&quot; -c &quot;SampleText&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\user.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\sampletext\4pp065_0571_p74\accessandsecurity\userrolesystem\user.user" LastWriteTime="2026-10-13 13:19:56" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\SampleText\4PP065_0571_P74\AccessAndSecurity\UserRoleSystem\User.user&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\User.br&quot; -zip -B D4.52 -F 1.6 -z n.d -P &quot;$(AS_PROJECT_PATH)&quot; -c &quot;SampleText&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ncsdcctrl.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ncsdcctrl\ncsdcctrl.ox" LastWriteTime="2026-11-19 14:08:10" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\sampletext\4pp065_0571_p74\cpu.per" LastWriteTime="2026-10-13 13:19:56" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\ncsdcctrl\ncsdcctrl.ox&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\ncsdcctrl.br&quot; -v V1.00.0 -f &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\NT.ofs&quot; -offsetLT &quot;$(AS_PROJECT_PATH)\Binaries\SampleText\4PP065_0571_P74\LT.ofs&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -extConstants -d &quot;runtime: V* - V*,asieccon: V* - V*&quot; -r Cyclic1 -p 2 -s &quot;ncsdcctrl&quot; -L &quot;Acp10_MC: V5.11.1, Acp10man: V5.11.1, Acp10par: V5.11.1, Acp10sdc: V5.11.1, AsBrStr: V*, AsIecCon: V*, asstring: V*, astime: V*, brsystem: V*, DriveLib: V*, NcGlobal: V5.11.1, Operator: V*, Runtime: V*, sys_lib: V*&quot; -P &quot;$(AS_PROJECT_PATH)&quot; " />
+    <AdditionalBuildTrigger Key="VolatileMemory" Value="65535" />
+    <AdditionalBuildTrigger Key="PermanentAnalogMemory" Value="0" />
+    <AdditionalBuildTrigger Key="PermanentDigitalMemory" Value="0" />
+    <AdditionalBuildTrigger Key="RemanentMemory" Value="4096" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ncsdcctrl\ncsdcctrl.ox">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ncsdcctrl\a.out" LastWriteTime="2026-11-19 14:08:10" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\ncsdcctrl\a.out&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\ncsdcctrl\ncsdcctrl.ox&quot; -T SG4 -r Cyclic1 -G V4.1.2  -B D4.52 " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ncsdcctrl\a.out">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ncsdcctrl\ncsdcctrlcyclic.st.o" LastWriteTime="2026-11-19 14:08:08" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ncsdcctrl\ncsdcctrlinit.st.o" LastWriteTime="2026-11-19 14:08:08" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ncsdcctrl\_bur_pvdef.st.o" LastWriteTime="2026-11-19 14:08:08" />
+    <CommandLine Parameter=" -link &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\ncsdcctrl\ncsdcctrlCyclic.st.o&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\ncsdcctrl\ncsdcctrlInit.st.o&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\ncsdcctrl\_bur_pvdef.st.o&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\ncsdcctrl\a.out&quot; -G V4.1.2  -T SG4 -M IA32 &quot;-Wl,$(AS_PROJECT_PATH)\Temp\Archives\SampleText\4PP065_0571_P74\libDriveLib.a&quot; &quot;-Wl,$(AS_PROJECT_PATH)\Logical\Libraries\Acp10_MC\SG4\IA32\libacp10_mc.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libAsIecCon.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libbrsystem.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libsys_lib.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libastime.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libAsBrStr.a&quot; &quot;-Wl,$(AS_PROJECT_PATH)\Logical\Libraries\NcGlobal\SG4\IA32\libncglobal.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libasstring.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\liboperator.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libruntime.a&quot; -specs=I386specs_brelf -nostdlib" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ncsdcctrl\ncsdcctrlcyclic.st.o">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\ncsdcctrl\ncsdcctrlcyclic.st" LastWriteTime="2026-10-22 11:50:58" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Logical\ncsdcctrl\ncsdcctrlCyclic.st&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\ncsdcctrl\ncsdcctrlCyclic.st.o&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -s &quot;ncsdcctrl&quot; -t &quot;$(AS_PROJECT_PATH)\Temp&quot; -pointers -extComments -extBitAccess -extConstants -D _SG4 -l &quot;$(AS_PROJECT_PATH)\Logical\ncsdcctrl\ncsdcctrl.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\ncsdcctrl\ncsdcctrl.var&quot; -g &quot;$(AS_PROJECT_PATH)\Logical\Global.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Runtime\runtime.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Operator\operator.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\AsIecCon\AsIecCon.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\astime\astime.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\sys_lib\sys_lib.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\asstring\asstring.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\DriveLib\Types.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10man\Acp10man.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\NcGlobal\NcGlobal.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10sdc\acp10sdc.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10_MC\acp10_mc.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\brsystem\brsystem.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\AsBrStr\AsBrStr.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Runtime\runtime.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Operator\operator.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\AsIecCon\AsIecCon.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\astime\astime.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\sys_lib\sys_lib.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\asstring\asstring.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\DriveLib\DriveLib.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\NcGlobal\NcGlobal.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10_MC\acp10_mc.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\brsystem\brsystem.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\AsBrStr\AsBrStr.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Global.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Runtime\runtime.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Operator\operator.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\AsIecCon\AsIecCon.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\astime\astime.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\sys_lib\sys_lib.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\asstring\asstring.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\DriveLib\Constants.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10par\Acp10par.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\NcGlobal\NcGlobal.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10sdc\acp10sdc.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10_MC\acp10_mc.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\brsystem\brsystem.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\AsBrStr\AsBrStr.var&quot; -P &quot;$(AS_PROJECT_PATH)&quot; " />
+    <AdditionalBuildTrigger Key="IecDeclarationsInAnsiC" Value="False" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ncsdcctrl\ncsdcctrlinit.st.o">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\ncsdcctrl\ncsdcctrlinit.st" LastWriteTime="2026-10-22 11:50:58" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Logical\ncsdcctrl\ncsdcctrlInit.st&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\ncsdcctrl\ncsdcctrlInit.st.o&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -s &quot;ncsdcctrl&quot; -t &quot;$(AS_PROJECT_PATH)\Temp&quot; -pointers -extComments -extBitAccess -extConstants -D _SG4 -l &quot;$(AS_PROJECT_PATH)\Logical\ncsdcctrl\ncsdcctrl.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\ncsdcctrl\ncsdcctrl.var&quot; -g &quot;$(AS_PROJECT_PATH)\Logical\Global.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Runtime\runtime.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Operator\operator.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\AsIecCon\AsIecCon.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\astime\astime.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\sys_lib\sys_lib.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\asstring\asstring.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\DriveLib\Types.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10man\Acp10man.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\NcGlobal\NcGlobal.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10sdc\acp10sdc.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10_MC\acp10_mc.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\brsystem\brsystem.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\AsBrStr\AsBrStr.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Runtime\runtime.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Operator\operator.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\AsIecCon\AsIecCon.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\astime\astime.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\sys_lib\sys_lib.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\asstring\asstring.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\DriveLib\DriveLib.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\NcGlobal\NcGlobal.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10_MC\acp10_mc.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\brsystem\brsystem.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\AsBrStr\AsBrStr.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Global.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Runtime\runtime.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Operator\operator.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\AsIecCon\AsIecCon.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\astime\astime.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\sys_lib\sys_lib.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\asstring\asstring.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\DriveLib\Constants.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10par\Acp10par.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\NcGlobal\NcGlobal.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10sdc\acp10sdc.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10_MC\acp10_mc.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\brsystem\brsystem.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\AsBrStr\AsBrStr.var&quot; -P &quot;$(AS_PROJECT_PATH)&quot; " />
+    <AdditionalBuildTrigger Key="IecDeclarationsInAnsiC" Value="False" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ncsdcctrl\_bur_pvdef.st.o">
+    <Prerequisite ID="c:\brautomation\as45\as\gnuinst\v4.1.2\i386-elf\include\bur\_bur_pvdef.st" LastWriteTime="2018-11-12 17:25:24" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ncsdcctrl\ncsdcctrlcyclic.st.o" LastWriteTime="2026-11-19 14:08:08" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ncsdcctrl\ncsdcctrlinit.st.o" LastWriteTime="2026-11-19 14:08:08" />
+    <CommandLine Parameter="&quot;C:\BrAutomation\AS45\AS\GnuInst\V4.1.2\i386-elf\include\bur\_bur_pvdef.st&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\ncsdcctrl\_bur_pvdef.st.o&quot; -S &quot;ncsdcctrlCyclic.st&quot; &quot;ncsdcctrlInit.st&quot;  -T SG4 -M IA32 -B D4.52 -G V4.1.2  -s &quot;ncsdcctrl&quot; -t &quot;$(AS_PROJECT_PATH)\Temp&quot; -pointers -extComments -extBitAccess -extConstants -D _SG4 -l &quot;$(AS_PROJECT_PATH)\Logical\ncsdcctrl\ncsdcctrl.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\ncsdcctrl\ncsdcctrl.var&quot; -g &quot;$(AS_PROJECT_PATH)\Logical\Global.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Runtime\runtime.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Operator\operator.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\AsIecCon\AsIecCon.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\astime\astime.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\sys_lib\sys_lib.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\asstring\asstring.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\DriveLib\Types.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10man\Acp10man.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\NcGlobal\NcGlobal.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10sdc\acp10sdc.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10_MC\acp10_mc.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\brsystem\brsystem.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\AsBrStr\AsBrStr.typ&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Runtime\runtime.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Operator\operator.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\AsIecCon\AsIecCon.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\astime\astime.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\sys_lib\sys_lib.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\asstring\asstring.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\DriveLib\DriveLib.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\NcGlobal\NcGlobal.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10_MC\acp10_mc.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\brsystem\brsystem.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\AsBrStr\AsBrStr.fun&quot; &quot;$(AS_PROJECT_PATH)\Logical\Global.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Runtime\runtime.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Operator\operator.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\AsIecCon\AsIecCon.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\astime\astime.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\sys_lib\sys_lib.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\asstring\asstring.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\DriveLib\Constants.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10par\Acp10par.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\NcGlobal\NcGlobal.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10sdc\acp10sdc.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10_MC\acp10_mc.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\brsystem\brsystem.var&quot; &quot;$(AS_PROJECT_PATH)\Logical\Libraries\AsBrStr\AsBrStr.var&quot; -P &quot;$(AS_PROJECT_PATH)&quot; " />
+    <AdditionalBuildTrigger Key="IecDeclarationsInAnsiC" Value="False" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\program.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\program\program.ox" LastWriteTime="2026-11-19 14:08:10" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\sampletext\4pp065_0571_p74\cpu.per" LastWriteTime="2026-10-13 13:19:56" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Program\Program.ox&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Program.br&quot; -v V1.00.0 -f &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\NT.ofs&quot; -offsetLT &quot;$(AS_PROJECT_PATH)\Binaries\SampleText\4PP065_0571_P74\LT.ofs&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -extConstants -r Cyclic4 -p 2 -s &quot;Program&quot; -L &quot;Acp10_MC: V5.11.1, Acp10man: V5.11.1, Acp10par: V5.11.1, Acp10sdc: V5.11.1, AsBrStr: V*, AsIecCon: V*, asstring: V*, astime: V*, brsystem: V*, DriveLib: V*, NcGlobal: V5.11.1, Operator: V*, Runtime: V*, sys_lib: V*&quot; -P &quot;$(AS_PROJECT_PATH)&quot; " />
+    <AdditionalBuildTrigger Key="VolatileMemory" Value="65535" />
+    <AdditionalBuildTrigger Key="PermanentAnalogMemory" Value="0" />
+    <AdditionalBuildTrigger Key="PermanentDigitalMemory" Value="0" />
+    <AdditionalBuildTrigger Key="RemanentMemory" Value="4096" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\program\program.ox">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\program\a.out" LastWriteTime="2026-11-19 14:08:10" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Program\a.out&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Program\Program.ox&quot; -T SG4 -r Cyclic4 -G V4.1.2  -B D4.52 " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\program\a.out">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\program\cyclic.c.o" LastWriteTime="2026-11-19 14:08:08" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\program\init.c.o" LastWriteTime="2026-11-19 14:08:08" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\program\exit.c.o" LastWriteTime="2026-11-19 14:08:10" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\program\_bur_pvdef.c.o" LastWriteTime="2026-11-19 14:08:10" />
+    <CommandLine Parameter=" -link &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Program\Cyclic.c.o&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Program\Init.c.o&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Program\Exit.c.o&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Program\_bur_pvdef.c.o&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Program\a.out&quot; -G V4.1.2  -T SG4 -M IA32 &quot;-Wl,$(AS_PROJECT_PATH)\Temp\Archives\SampleText\4PP065_0571_P74\libDriveLib.a&quot; &quot;-Wl,$(AS_PROJECT_PATH)\Logical\Libraries\Acp10_MC\SG4\IA32\libacp10_mc.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libAsIecCon.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libbrsystem.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libsys_lib.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libastime.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libAsBrStr.a&quot; &quot;-Wl,$(AS_PROJECT_PATH)\Logical\Libraries\NcGlobal\SG4\IA32\libncglobal.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libasstring.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\liboperator.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libruntime.a&quot; -specs=I386specs_brelf" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\program\cyclic.c.o">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\program\cyclic.c" LastWriteTime="2026-11-10 16:10:12" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Logical\Program\Cyclic.c&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Program\Cyclic.c.o&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -s &quot;Program&quot; -t &quot;$(AS_PROJECT_PATH)\Temp&quot; -specs=I386specs_brelf -I &quot;$(AS_PROJECT_PATH)\Logical\Program&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes\Program&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes&quot; -trigraphs -fno-asm -D _DEFAULT_INCLUDES -D _SG4 -fPIC -O0 -g -Wall -include &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Libraries.h&quot; -x c -P &quot;$(AS_PROJECT_PATH)&quot;" />
+    <AdditionalBuildTrigger Key="IecDeclarationsInAnsiC" Value="False" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\program\init.c.o">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\program\init.c" LastWriteTime="2026-11-10 16:10:32" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Logical\Program\Init.c&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Program\Init.c.o&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -s &quot;Program&quot; -t &quot;$(AS_PROJECT_PATH)\Temp&quot; -specs=I386specs_brelf -I &quot;$(AS_PROJECT_PATH)\Logical\Program&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes\Program&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes&quot; -trigraphs -fno-asm -D _DEFAULT_INCLUDES -D _SG4 -fPIC -O0 -g -Wall -include &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Libraries.h&quot; -x c -P &quot;$(AS_PROJECT_PATH)&quot;" />
+    <AdditionalBuildTrigger Key="IecDeclarationsInAnsiC" Value="False" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\program\exit.c.o">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\program\exit.c" LastWriteTime="2026-10-13 13:33:40" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Logical\Program\Exit.c&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Program\Exit.c.o&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -s &quot;Program&quot; -t &quot;$(AS_PROJECT_PATH)\Temp&quot; -specs=I386specs_brelf -I &quot;$(AS_PROJECT_PATH)\Logical\Program&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes\Program&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes&quot; -trigraphs -fno-asm -D _DEFAULT_INCLUDES -D _SG4 -fPIC -O0 -g -Wall -include &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Libraries.h&quot; -x c -P &quot;$(AS_PROJECT_PATH)&quot;" />
+    <AdditionalBuildTrigger Key="IecDeclarationsInAnsiC" Value="False" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\program\_bur_pvdef.c.o">
+    <Prerequisite ID="c:\brautomation\as45\as\gnuinst\v4.1.2\i386-elf\include\bur\_bur_pvdef.c" LastWriteTime="2018-11-12 17:25:24" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\program\cyclic.c.o" LastWriteTime="2026-11-19 14:08:08" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\program\init.c.o" LastWriteTime="2026-11-19 14:08:08" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\program\exit.c.o" LastWriteTime="2026-11-19 14:08:10" />
+    <CommandLine Parameter="&quot;C:\BrAutomation\AS45\AS\GnuInst\V4.1.2\i386-elf\include\bur\_bur_pvdef.c&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Program\_bur_pvdef.c.o&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -s &quot;Program&quot; -t &quot;$(AS_PROJECT_PATH)\Temp&quot; -specs=I386specs_brelf -I &quot;$(AS_PROJECT_PATH)\Logical\Program&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes\Program&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes&quot; -trigraphs -fno-asm -D _DEFAULT_INCLUDES -D _SG4 -fPIC -O0 -g -Wall -include &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Libraries.h&quot; -x c -P &quot;$(AS_PROJECT_PATH)&quot;" />
+    <AdditionalBuildTrigger Key="IecDeclarationsInAnsiC" Value="False" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\acp10sdc.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\libraries\acp10sdc\sg4\ia32\acp10sdc.br" LastWriteTime="2020-07-21 11:42:04" />
+    <CommandLine Parameter="/c copy /B /Y &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10sdc\SG4\IA32\acp10sdc.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\acp10sdc.br&quot; &gt; nul" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\sys_lib.br">
+    <Prerequisite ID="c:\brautomation\as\system\d0452\sg4\ia32\sys_lib.br" LastWriteTime="2018-12-06 02:00:56" />
+    <CommandLine Parameter="/c copy /B /Y &quot;C:\BrAutomation\AS\System\D0452\SG4\IA32\sys_lib.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\sys_lib.br&quot; &gt; nul" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\runtime.br">
+    <Prerequisite ID="c:\brautomation\as\system\d0452\sg4\ia32\runtime.br" LastWriteTime="2018-12-06 02:00:56" />
+    <CommandLine Parameter="/c copy /B /Y &quot;C:\BrAutomation\AS\System\D0452\SG4\IA32\runtime.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\runtime.br&quot; &gt; nul" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\asstring.br">
+    <Prerequisite ID="c:\brautomation\as\system\d0452\sg4\ia32\asstring.br" LastWriteTime="2018-12-06 02:00:52" />
+    <CommandLine Parameter="/c copy /B /Y &quot;C:\BrAutomation\AS\System\D0452\SG4\IA32\asstring.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\asstring.br&quot; &gt; nul" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\drivelib.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\drivelib\drivelib.ox" LastWriteTime="2026-11-19 14:08:10" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\libraries\drivelib\ansic.lby" LastWriteTime="2026-11-10 16:00:34" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\DriveLib\DriveLib.ox&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\DriveLib.br&quot; -v V1.00.0 -f &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\NT.ofs&quot; -offsetLT &quot;$(AS_PROJECT_PATH)\Binaries\SampleText\4PP065_0571_P74\LT.ofs&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -extConstants -r Library -s &quot;Libraries.DriveLib&quot; -L &quot;Acp10_MC: V5.11.1, Acp10man: V5.11.1, Acp10par: V5.11.1, Acp10sdc: V5.11.1, AsBrStr: V*, AsIecCon: V*, asstring: V*, astime: V*, brsystem: V*, DriveLib: V*, NcGlobal: V5.11.1, Operator: V*, Runtime: V*, sys_lib: V*&quot; -P &quot;$(AS_PROJECT_PATH)&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\drivelib\drivelib.ox">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\drivelib\a.out" LastWriteTime="2026-11-19 14:08:10" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\DriveLib\a.out&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\DriveLib\DriveLib.ox&quot; -T SG4 -r Library -G V4.1.2  -B D4.52 " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\drivelib\a.out">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\drivelib\drivestatemachine.c.o" LastWriteTime="2026-11-19 14:08:10" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\drivelib\doorstatemachine.c.o" LastWriteTime="2026-11-19 14:08:10" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\drivelib\ledstatemachine.c.o" LastWriteTime="2026-11-19 14:08:10" />
+    <CommandLine Parameter=" -link &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\DriveLib\DriveStateMachine.c.o&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\DriveLib\DoorStateMachine.c.o&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\DriveLib\LedStateMachine.c.o&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\DriveLib\a.out&quot; &quot;-Wl,--version-script=$(AS_PROJECT_PATH)\Temp\Archives\SampleText\4PP065_0571_P74\libDriveLib.expmap&quot; -G V4.1.2  -T SG4 -M IA32 &quot;-Wl,$(AS_PROJECT_PATH)\Logical\Libraries\Acp10_MC\SG4\IA32\libacp10_mc.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libAsIecCon.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libbrsystem.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libsys_lib.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libastime.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libAsBrStr.a&quot; &quot;-Wl,$(AS_PROJECT_PATH)\Logical\Libraries\NcGlobal\SG4\IA32\libncglobal.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libasstring.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\liboperator.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libruntime.a&quot; -specs=I386specs_brelf" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\drivelib\drivestatemachine.c.o">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\libraries\drivelib\drivestatemachine.c" LastWriteTime="2026-11-10 16:05:02" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Logical\Libraries\DriveLib\DriveStateMachine.c&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\DriveLib\DriveStateMachine.c.o&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -s &quot;Libraries.DriveLib&quot; -t &quot;$(AS_PROJECT_PATH)\Temp&quot; -specs=I386specs_brelf -r Library -I &quot;$(AS_PROJECT_PATH)\Logical\Libraries\DriveLib&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes\Libraries\DriveLib&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes&quot; -trigraphs -fno-asm -D _DEFAULT_INCLUDES -D _SG4 -fPIC -O0 -g -Wall -include &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Libraries.h&quot; -D _DRIVELIB_EXPORT -x c -P &quot;$(AS_PROJECT_PATH)&quot;" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\drivelib\doorstatemachine.c.o">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\libraries\drivelib\doorstatemachine.c" LastWriteTime="2026-11-19 13:44:18" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Logical\Libraries\DriveLib\DoorStateMachine.c&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\DriveLib\DoorStateMachine.c.o&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -s &quot;Libraries.DriveLib&quot; -t &quot;$(AS_PROJECT_PATH)\Temp&quot; -specs=I386specs_brelf -r Library -I &quot;$(AS_PROJECT_PATH)\Logical\Libraries\DriveLib&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes\Libraries\DriveLib&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes&quot; -trigraphs -fno-asm -D _DEFAULT_INCLUDES -D _SG4 -fPIC -O0 -g -Wall -include &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Libraries.h&quot; -D _DRIVELIB_EXPORT -x c -P &quot;$(AS_PROJECT_PATH)&quot;" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\drivelib\ledstatemachine.c.o">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\libraries\drivelib\ledstatemachine.c" LastWriteTime="2026-11-19 14:07:00" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Logical\Libraries\DriveLib\LedStateMachine.c&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\DriveLib\LedStateMachine.c.o&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -s &quot;Libraries.DriveLib&quot; -t &quot;$(AS_PROJECT_PATH)\Temp&quot; -specs=I386specs_brelf -r Library -I &quot;$(AS_PROJECT_PATH)\Logical\Libraries\DriveLib&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes\Libraries\DriveLib&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes&quot; -trigraphs -fno-asm -D _DEFAULT_INCLUDES -D _SG4 -fPIC -O0 -g -Wall -include &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\Libraries.h&quot; -D _DRIVELIB_EXPORT -x c -P &quot;$(AS_PROJECT_PATH)&quot;" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\acp10man.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\libraries\acp10man\sg4\ia32\acp10man.br" LastWriteTime="2020-07-21 11:49:58" />
+    <CommandLine Parameter="/c copy /B /Y &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10man\SG4\IA32\acp10man.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\acp10man.br&quot; &gt; nul" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\acp10par.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\libraries\acp10par\sg4\ia32\acp10par.br" LastWriteTime="2020-07-21 11:50:28" />
+    <CommandLine Parameter="/c copy /B /Y &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10par\SG4\IA32\acp10par.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\acp10par.br&quot; &gt; nul" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ncglobal.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\libraries\ncglobal\sg4\ia32\ncglobal.br" LastWriteTime="2020-07-21 11:49:14" />
+    <CommandLine Parameter="/c copy /B /Y &quot;$(AS_PROJECT_PATH)\Logical\Libraries\NcGlobal\SG4\IA32\ncglobal.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\ncglobal.br&quot; &gt; nul" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\acp10_mc.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\libraries\acp10_mc\sg4\ia32\acp10_mc.br" LastWriteTime="2020-07-20 10:39:34" />
+    <CommandLine Parameter="/c copy /B /Y &quot;$(AS_PROJECT_PATH)\Logical\Libraries\Acp10_MC\SG4\IA32\acp10_mc.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\acp10_mc.br&quot; &gt; nul" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\brsystem.br">
+    <Prerequisite ID="c:\brautomation\as\system\d0452\sg4\ia32\brsystem.br" LastWriteTime="2018-12-06 02:00:52" />
+    <CommandLine Parameter="/c copy /B /Y &quot;C:\BrAutomation\AS\System\D0452\SG4\IA32\brsystem.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\brsystem.br&quot; &gt; nul" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\asbrstr.br">
+    <Prerequisite ID="c:\brautomation\as\system\d0452\sg4\ia32\asbrstr.br" LastWriteTime="2018-12-06 02:00:42" />
+    <CommandLine Parameter="/c copy /B /Y &quot;C:\BrAutomation\AS\System\D0452\SG4\IA32\AsBrStr.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\AsBrStr.br&quot; &gt; nul" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\acp10etxen.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\acp10etxen\acp10etxen.ett" LastWriteTime="2026-10-22 11:51:10" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Logical\acp10etxen\acp10etxen.ett&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\acp10etxen.br&quot; -T SG4 -B D4.52 -v V1.00.0 -s &quot;acp10etxen&quot; -L &quot;Acp10_MC: V5.11.1, Acp10man: V5.11.1, Acp10par: V5.11.1, NcGlobal: V5.11.1&quot; -P &quot;$(AS_PROJECT_PATH)&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\gaxis01a.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\gaxis01obj\gaxis01a\gaxis01a.apt" LastWriteTime="2026-10-22 11:51:14" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Logical\gAxis01obj\gAxis01a\gAxis01a.apt&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\gAxis01a.br&quot; -T SG4 -B D4.52 -v V1.00.0 -s &quot;gAxis01obj.gAxis01a&quot; -L &quot;Acp10_MC: V5.11.1, Acp10man: V5.11.1, Acp10par: V5.11.1, NcGlobal: V5.11.1&quot; -warmRestart -P &quot;$(AS_PROJECT_PATH)&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\gaxis01i.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\gaxis01obj\gaxis01i\gaxis01i.ax" LastWriteTime="2026-10-22 11:51:14" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Logical\gAxis01obj\gAxis01i\gAxis01i.ax&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\gAxis01i.br&quot; -T SG4 -B D4.52 -v V1.00.0 -s &quot;gAxis01obj.gAxis01i&quot; -L &quot;Acp10_MC: V5.11.1, Acp10man: V5.11.1, Acp10par: V5.11.1, NcGlobal: V5.11.1&quot; -warmRestart -P &quot;$(AS_PROJECT_PATH)&quot; " />
+  </Rule>
+  <Rule ID="#cpu_tp.mak">
+    <CommandLine Parameter=" -r -f &quot;$(AS_PROJECT_PATH)\Temp\Objects\SampleText\4PP065_0571_P74\#cpu_tp.mak&quot; -k" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\binaries\sampletext\4pp065_0571_p74\transfer.lst">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\acp10map.br" LastWriteTime="2026-11-19 14:08:14" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\acp10cfg.br" LastWriteTime="2026-11-19 14:08:16" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\iomap.br" LastWriteTime="2026-11-19 14:08:16" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ashwac.br" LastWriteTime="2026-11-19 14:08:14" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\sysconf.br" LastWriteTime="2026-11-19 14:08:14" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\asfw.br" LastWriteTime="2026-11-19 14:08:14" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ashwd.br" LastWriteTime="2026-11-19 14:08:16" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\arconfig.br" LastWriteTime="2026-11-19 14:08:16" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\acp10sys.br" LastWriteTime="2026-10-22 11:51:00" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\udbdef.br" LastWriteTime="2018-11-12 17:25:24" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\tcdata.br" LastWriteTime="2026-11-19 14:08:18" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\role.br" LastWriteTime="2026-11-19 14:08:14" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\user.br" LastWriteTime="2026-11-19 14:08:14" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ncsdcctrl.br" LastWriteTime="2026-11-19 14:08:10" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\program.br" LastWriteTime="2026-11-19 14:08:10" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\acp10sdc.br" LastWriteTime="2020-07-21 11:42:04" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\sys_lib.br" LastWriteTime="2018-12-06 02:00:56" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\runtime.br" LastWriteTime="2018-12-06 02:00:56" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\asstring.br" LastWriteTime="2018-12-06 02:00:52" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\drivelib.br" LastWriteTime="2026-11-19 14:08:12" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\acp10man.br" LastWriteTime="2020-07-21 11:49:58" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\acp10par.br" LastWriteTime="2020-07-21 11:50:28" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\ncglobal.br" LastWriteTime="2020-07-21 11:49:14" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\acp10_mc.br" LastWriteTime="2020-07-20 10:39:34" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\brsystem.br" LastWriteTime="2018-12-06 02:00:52" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\asbrstr.br" LastWriteTime="2018-12-06 02:00:42" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\acp10etxen.br" LastWriteTime="2026-11-19 14:08:16" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\gaxis01a.br" LastWriteTime="2026-11-19 14:08:16" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\sampletext\4pp065_0571_p74\gaxis01i.br" LastWriteTime="2026-11-19 14:08:16" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\sampletext\4pp065_0571_p74\cpu.sw" LastWriteTime="2026-11-10 16:10:56" />
+    <CommandLine Parameter=" &quot;$(AS_PROJECT_PATH)\DriveControl.apj&quot; -t &quot;$(AS_PROJECT_PATH)\Temp&quot; -o &quot;$(AS_PROJECT_PATH)\Binaries&quot; -c &quot;SampleText&quot; -i &quot;C:\BrAutomation\AS45&quot; -S &quot;4PP065_0571_P74&quot; -all -A &quot;PP065&quot; -pil -swFiles &quot;$(AS_PROJECT_PATH)\Physical\SampleText\4PP065_0571_P74\Cpu.sw&quot; -Z &quot;Acp10Arnc0: 5.11.1, UnitSystem: n.d, TextSystem: n.d, ProgrammingSystem: n.d, Connectivity: n.d, AAS: n.d&quot; -C &quot;/RT=1000 /AM=* /SDT=5 /DAIP=10.0.1.10 /REPO=11159 /ANSL=1 /PT=11169&quot; -D &quot;/IF=tcpip /LOPO=11159 /SA=1&quot; -M IA32 -T SG4" />
+  </Rule>
+</RuleSetOptions>
