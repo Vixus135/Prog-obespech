@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.5.2.102?>
+<State Top="0" Left="0" Width="0" Height="0" WindowState="Normal" xmlns="http://br-automation.co.at/AS/State">
+  <TextEdit ID="C:\Users\admin\Documents\duriki\lox\LrBr2\Logical\Program\Cyclic.c" CaretLine="16" CaretColumn="1" FirstVisibleLine="1">
+    <Bookmarks />
+  </TextEdit>
+  <TextEdit ID="C:\Users\admin\Documents\duriki\lox\LrBr2\Logical\Libraries\DriveLib\LedStateMachine.c" CaretLine="71" CaretColumn="18" FirstVisibleLine="52">
+    <Bookmarks />
+  </TextEdit>
+  <TextEdit ID="C:\Users\admin\Documents\duriki\lox\LrBr2\Logical\Libraries\DriveLib\DriveStateMachine.c" CaretLine="29" CaretColumn="24" FirstVisibleLine="10">
+    <Bookmarks />
+  </TextEdit>
+  <TextEdit ID="C:\Users\admin\Documents\duriki\lox\LrBr2\Logical\Libraries\DriveLib\DoorStateMachine.c" CaretLine="37" CaretColumn="38" FirstVisibleLine="1">
+    <Bookmarks />
+  </TextEdit>
+</State>

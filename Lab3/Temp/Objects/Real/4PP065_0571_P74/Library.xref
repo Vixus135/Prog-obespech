@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Crossref Scope="Libraries.Library" AppMod="">
+  <Vars />
+  <Consts />
+  <Funcs>
+    <Func Name="FB_Integrator" Lib="">
+      <File Name="C:/Users/admin/Desktop/Kvbo0823/LrBr3/Logical/Libraries/Library/FB_Regulator.c">
+        <Pos L="18" C="2" PS=" Ln:18, Col:2" />
+      </File>
+    </Func>
+  </Funcs>
+</Crossref>

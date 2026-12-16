@@ -1,0 +1,16 @@
+VAR
+	k : INT := 0;
+	axis_X : FB_Axis;
+	coil_powered : BOOL := FALSE;
+	direction_button : BOOL := FALSE;
+	extraPosHwEnd : BOOL := FALSE;
+	extraNegHwEnd : BOOL := FALSE;
+	realPosHwEnd : BOOL := FALSE;
+	realNegHwEnd : BOOL := FALSE;
+	coil_pwm_value : {REDUND_UNREPLICABLE} INT := 200;
+	fb_controller : FB_Controller;
+	pwm_period : {REDUND_UNREPLICABLE} UINT := 200;
+	iPosHwEnd : BOOL := FALSE;
+	iNegHwEnd : BOOL := FALSE;
+	Already_Homed : BOOL := FALSE;
+END_VAR
