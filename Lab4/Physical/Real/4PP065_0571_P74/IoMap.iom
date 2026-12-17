@@ -1,0 +1,24 @@
+VAR_CONFIG
+	::SDCAxisCtr:pwm_period AT %QW."X20MM4456".PeriodDurationPWM;
+	::SDCAxisCtr:coil_pwm_value AT %QW."X20MM4456".PulseWidthCurrentPWM04;
+	::SDCAxisCtr:axis_X.pwm_value AT %QW."X20MM4456".PulseWidthCurrentPWM01;
+	::SDCAxisCtr:axis_X.reset_error AT %QX."X20MM4456".ClearError01;
+	::SDCAxisCtr:axis_X.reset_counter AT %QX."X20MM4456".ResetCounter01;
+	::AxisX_EncIf.iActPos AT %IW."X20MM4456".Counter01;
+	::AxisX_DiDoIf.iPosHwEnd AT %IX."X20MM4456".StatusInput03;
+	::SDCAxisCt1:axis_Y.pwm_value AT %QW."X20MM4456".PulseWidthCurrentPWM02;
+	::SDCAxisCt2:axis_Z.pwm_value AT %QW."X20MM4456".PulseWidthCurrentPWM03;
+	::SDCAxisCt2:axis_Z.reset_counter AT %QX."X20MM4456".ResetCounter03;
+	::AxisY_DiDoIf.iPosHwEnd AT %IX."X20MM4456".StatusInput07;
+	::AxisY_DiDoIf.iNegHwEnd AT %IX."X20MM4456".StatusInput08;
+	::AxisZ_DiDoIf.iNegHwEnd AT %IX."X20MM4456".StatusInput12;
+	::AxisZ_DiDoIf.iPosHwEnd AT %IX."X20MM4456".StatusInput11;
+	::coil_powered AT %IX."X20DI9371".DigitalInput02;
+	::tumbler AT %IX."X20DI9371".DigitalInput01;
+	::SDCAxisCtr:posEnable.enable AT %IX."X20DI9371".DigitalInput03;
+	::SDCAxisCt1:posEnable.enable AT %IX."X20DI9371".DigitalInput04;
+	::SDCAxisCt2:posEnable.enable AT %IX."X20DI9371".DigitalInput05;
+	::AxisY_EncIf.iActPos AT %IW."X20MM4456".Counter02;
+	::AxisZ_EncIf.iActPos AT %IW."X20MM4456".Counter03;
+	::AxisX_DiDoIf.iNegHwEnd AT %IX."X20MM4456".StatusInput04;
+END_VAR
